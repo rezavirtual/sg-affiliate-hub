@@ -1,6 +1,7 @@
 dist/
 hub-dist.zip
 node.cmd
+.env
 
 deploy-hub-pages.js
 deploy-hub.js

@@ -1,0 +1,448 @@
+{
+  "generatedAt": "2026-12-13T08:56:39.050Z",
+  "networkName": "AuraEquip Singapore Affiliate Network",
+  "associateTag": "pettechsg-22",
+  "revenueStatus": "CRITICAL_ZERO_REVENUE",
+  "summary": {
+    "totalSkus": 114,
+    "totalGuides": 42,
+    "totalClicks": 0,
+    "totalOrders": 0,
+    "activationMilestoneOrders": 3,
+    "ordersNeededForActivation": 3,
+    "totalCommSgd": 0,
+    "monthlyTargetCommissionSgd": 3547,
+    "monthlyTargetOrders": 210,
+    "targetAttainmentPct": 0
+  },
+  "stores": [
+    {
+      "id": "camp",
+      "name": "CampTech SG",
+      "domain": "https://camp.auraequip.com",
+      "skuCount": 40,
+      "inStockCount": 33,
+      "inStockPct": 82.5,
+      "productPages": 40,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 45,
+      "targetMonthlyCommSgd": 668,
+      "gapOrders": 45,
+      "gapCommSgd": 668,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 48,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B0F4J9WFY8",
+          "title": "Renogy 200W Foldable Monocrystalline Solar Panel with Kickstand",
+          "priceSgd": 374.42,
+          "estCommSgd": 33.7,
+          "slug": "renogy-renogy-200w-foldable-monocrystalline-solar-b0f4j9wfy8",
+          "inStock": true
+        },
+        {
+          "asin": "B08G4R7SG5",
+          "title": "CAMPROS 8-Person Family Camping Tent Waterproof Windproof",
+          "priceSgd": 323.61,
+          "estCommSgd": 29.12,
+          "slug": "campros-cp-campros-8-person-family-camping-tent-water-b08g4r7sg5",
+          "inStock": true
+        },
+        {
+          "asin": "B0D2LQV6QN",
+          "title": "MHPOWOS 220W Weatherproof IP67 Foldable Solar Panel",
+          "priceSgd": 304.35,
+          "estCommSgd": 27.39,
+          "slug": "mhpowos-mhpowos-220w-weatherproof-ip67-foldable-so-b0d2lqv6qn",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B0CZRD7M5P",
+          "title": "Camping Moon 1.5L Stainless Steel Campfire Pouring Kettle",
+          "priceSgd": 64.81,
+          "estCommSgd": 5.83,
+          "slug": "camping-moon-camping-moon-15l-stainless-steel-campfire--b0czrd7m5p",
+          "inStock": true
+        },
+        {
+          "asin": "B0H1NW4WB4",
+          "title": "Aonijie Ultralight Hydration Running Backpack Vest with 1.5L Bladder",
+          "priceSgd": 62.95,
+          "estCommSgd": 5.67,
+          "slug": "aonijie-aonijie-ultralight-hydration-running-backp-b0h1nw4wb4",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    },
+    {
+      "id": "air",
+      "name": "PureAir SG",
+      "domain": "https://air.auraequip.com",
+      "skuCount": 14,
+      "inStockCount": 8,
+      "inStockPct": 57.1,
+      "productPages": 14,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 32,
+      "targetMonthlyCommSgd": 768,
+      "gapOrders": 32,
+      "gapCommSgd": 768,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 20,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B08DNJ8L55",
+          "title": "Temtop LKC-1000S+ 2nd Gen Professional Formaldehyde & PM2.5 Air Monitor",
+          "priceSgd": 225.08,
+          "estCommSgd": 22.51,
+          "slug": "temtop-lkc-1000s-plus-professional-air-quality-detector",
+          "inStock": true
+        },
+        {
+          "asin": "B09W9TPJGZ",
+          "title": "All-in-1 Dehumidifier and Air Purifier Combo with Negative Ion Generator",
+          "priceSgd": 164.96,
+          "estCommSgd": 16.5,
+          "slug": "all-in-1-dehumidifier-air-purifier-negative-ion",
+          "inStock": true
+        },
+        {
+          "asin": "B0GL7NYHP3",
+          "title": "AromaRoom Smart Air Purifier for Large Living Spaces with Real-Time PM2.5 Monitor",
+          "priceSgd": 116.17,
+          "estCommSgd": 11.62,
+          "slug": "aromaroom-smart-hepa-air-purifier-pm25-monitor",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B0BS1QGN4Y",
+          "title": "Rubson AERO 360° Non-Electric Aerodynamic Moisture Absorber Device",
+          "priceSgd": 25.96,
+          "estCommSgd": 2.6,
+          "slug": "rubson-aero-360-rechargeable-dehumidifier-closet",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    },
+    {
+      "id": "brew",
+      "name": "BrewTech SG",
+      "domain": "https://brew.auraequip.com",
+      "skuCount": 17,
+      "inStockCount": 14,
+      "inStockPct": 82.4,
+      "productPages": 17,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 28,
+      "targetMonthlyCommSgd": 529,
+      "gapOrders": 28,
+      "gapCommSgd": 529,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 21,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B0DSVVTN8T",
+          "title": "Fully Automatic 20-Bar Professional Espresso Machine with Microfoam Milk Wand",
+          "priceSgd": 583.46,
+          "estCommSgd": 52.51,
+          "slug": "fully-automatic-20-bar-professional-espresso-machine",
+          "inStock": true
+        },
+        {
+          "asin": "B0HH9FJNCF",
+          "title": "Kismile Commercial 20-Bar Stainless Steel Espresso Station with Dual PID Temperature",
+          "priceSgd": 581.62,
+          "estCommSgd": 52.35,
+          "slug": "kismile-commercial-espresso-coffee-maker-steam-wand",
+          "inStock": true
+        },
+        {
+          "asin": "B07TX8MT4F",
+          "title": "De'Longhi Nespresso Lattissima One – Capsule Coffee Maker with Automatic Milk System",
+          "priceSgd": 480,
+          "estCommSgd": 43.2,
+          "slug": "delonghi-nespresso-lattissima-one-capsule-machine",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B0G5PL51K7",
+          "title": "4-in-1 Electric Automatic Milk Frother & Steamer with Warm/Cold Foam Modes",
+          "priceSgd": 50.41,
+          "estCommSgd": 4.54,
+          "slug": "electric-automatic-milk-frother-steamer-4in1",
+          "inStock": true
+        },
+        {
+          "asin": "B07C9GG9XH",
+          "title": "HARIO VKF-120-MB Fit V60 Precision Flow Drip Kettle 800ml Matte Black",
+          "priceSgd": 44.13,
+          "estCommSgd": 3.97,
+          "slug": "hario-vkf-120-mb-fit-v60-precision-kettle-matte-black",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    },
+    {
+      "id": "pet",
+      "name": "PetTech SG",
+      "domain": "https://pet.auraequip.com",
+      "skuCount": 13,
+      "inStockCount": 8,
+      "inStockPct": 61.5,
+      "productPages": 13,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 60,
+      "targetMonthlyCommSgd": 434,
+      "gapOrders": 60,
+      "gapCommSgd": 434,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 31,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B0B5ZJBC8L",
+          "title": "PETLIBRO Smart Feeder with 1080p Video Camera",
+          "priceSgd": 210.63,
+          "estCommSgd": 17.9,
+          "slug": "petlibro-smart-feeder-1080p-camera",
+          "inStock": true
+        },
+        {
+          "asin": "B09S8WMJY9",
+          "title": "PETLIBRO Automatic Cat Feeder 5G WiFi App Control",
+          "priceSgd": 120.92,
+          "estCommSgd": 10.28,
+          "slug": "petlibro-automatic-cat-feeder-5g-wifi",
+          "inStock": true
+        },
+        {
+          "asin": "B0G52NY6HZ",
+          "title": "Tractive XL Smarter Dog GPS Tracker 2026 Edition",
+          "priceSgd": 110.13,
+          "estCommSgd": 9.36,
+          "slug": "tractive-xl-smarter-dog-gps-tracker",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B09DSVFNRW",
+          "title": "Tomxcute Stainless Steel Smart Pet Water Fountain 3.2L",
+          "priceSgd": 51.52,
+          "estCommSgd": 4.38,
+          "slug": "tomxcute-stainless-steel-pet-fountain",
+          "inStock": true
+        },
+        {
+          "asin": "B0D63657GY",
+          "title": "Tile by Life360 Mate Bluetooth Pet & Item Finder Tag",
+          "priceSgd": 36.23,
+          "estCommSgd": 3.08,
+          "slug": "tile-mate-bluetooth-pet-locator-tag",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    },
+    {
+      "id": "ergo",
+      "name": "ErgoDesk SG",
+      "domain": "https://ergo.auraequip.com",
+      "skuCount": 16,
+      "inStockCount": 13,
+      "inStockPct": 81.3,
+      "productPages": 16,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 20,
+      "targetMonthlyCommSgd": 612,
+      "gapOrders": 20,
+      "gapCommSgd": 612,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 23,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B08XXG34F3",
+          "title": "Executive High-Back Ergonomic Mesh Chair with Dynamic Lumbar Support",
+          "priceSgd": 278.02,
+          "estCommSgd": 25.02,
+          "slug": "executive-high-back-ergonomic-mesh-chair",
+          "inStock": true
+        },
+        {
+          "asin": "B0CG6TN45R",
+          "title": "TRALT Ergonomic Reclining Mesh Chair with Extendable Padded Leg Rest",
+          "priceSgd": 254.09,
+          "estCommSgd": 22.87,
+          "slug": "tralt-ergonomic-reclining-mesh-chair-footrest",
+          "inStock": true
+        },
+        {
+          "asin": "B0FF3XBWFY",
+          "title": "Marsail Ergonomic Mesh Office Chair with Padded Lumbar & 3D Headrest",
+          "priceSgd": 219.36,
+          "estCommSgd": 19.74,
+          "slug": "marsail-ergonomic-mesh-office-chair-lumbar",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B0CPHRH6QL",
+          "title": "Suptek Heavy-Duty Desk Monitor Mount Stand (13\" to 32\" Screens)",
+          "priceSgd": 40.37,
+          "estCommSgd": 3.63,
+          "slug": "suptek-monitor-stand-arm-13-to-32-inches",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    },
+    {
+      "id": "glow",
+      "name": "GlowDevice SG",
+      "domain": "https://glow.auraequip.com",
+      "skuCount": 14,
+      "inStockCount": 13,
+      "inStockPct": 92.9,
+      "productPages": 14,
+      "guidePages": 7,
+      "trackedClicks": 0,
+      "trackedOrders": 0,
+      "trackedCommSgd": 0,
+      "targetMonthlyOrders": 25,
+      "targetMonthlyCommSgd": 536,
+      "gapOrders": 25,
+      "gapCommSgd": 536,
+      "seo": {
+        "hasIndex": true,
+        "hasSitemap": true,
+        "hasRobots": true,
+        "hasJsonLd": true,
+        "hasOpenGraph": true,
+        "taggedLinks": 18,
+        "untaggedAmazonLinks": 0
+      },
+      "topAnchors": [
+        {
+          "asin": "B09WG9R7MY",
+          "title": "Smart IPL Silk·Expert Pro 5 At-Home Laser Hair Removal System (IPL5157)",
+          "priceSgd": 581.37,
+          "estCommSgd": 63.95,
+          "slug": "braun-smart-ipl-silk-expert-pro-5-ipl5157",
+          "inStock": true
+        },
+        {
+          "asin": "B09QQ8MWGT",
+          "title": "Photon 7-Color LED Light Therapy & Near-Infrared Facial Rejuvenation Mask",
+          "priceSgd": 386.89,
+          "estCommSgd": 42.56,
+          "slug": "bestqool-photon-7-color-led-light-therapy-mask",
+          "inStock": true
+        },
+        {
+          "asin": "B0GVSBV7V9",
+          "title": "Pro 25J Triple-Pulse Sapphire Ice-Cooling IPL Laser Hair Removal Handset",
+          "priceSgd": 283.86,
+          "estCommSgd": 31.22,
+          "slug": "glowpro-sapphire-pro-25j-triple-pulse-sapphire-ice",
+          "inStock": true
+        }
+      ],
+      "cookieTriggers": [
+        {
+          "asin": "B0HGY31CNT",
+          "title": "288-LED Silicone Red, Blue & Near-Infrared Light Therapy Face Mask",
+          "priceSgd": 57.63,
+          "estCommSgd": 6.34,
+          "slug": "copyjoy-288-led-silicone-red-blue-nir-mask",
+          "inStock": true
+        },
+        {
+          "asin": "B07FSBH6XY",
+          "title": "Heated Anti-Frizz Ceramic Hair Straightening Brush (BHH880)",
+          "priceSgd": 54,
+          "estCommSgd": 5.94,
+          "slug": "philips-beauty-heated-anti-frizz-ceramic-hair-stra",
+          "inStock": true
+        }
+      ],
+      "issues": [
+        "ZERO_REVENUE: 0 orders tracked",
+        "ZERO_TRAFFIC: 0 affiliate clicks tracked"
+      ]
+    }
+  ]
+}

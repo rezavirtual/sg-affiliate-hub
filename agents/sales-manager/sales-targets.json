@@ -1,0 +1,70 @@
+{
+  "networkName": "AuraEquip Singapore Affiliate Network",
+  "associateTag": "pettechsg-22",
+  "currency": "SGD",
+  "activationMilestoneOrders": 3,
+  "monthlyTargetCommissionSgd": 3547,
+  "monthlyTargetOrders": 210,
+  "stores": [
+    {
+      "id": "camp",
+      "name": "CampTech SG",
+      "dir": "C:\\AI\\CampTech-SG",
+      "domain": "https://camp.auraequip.com",
+      "avgTicketSgd": 165,
+      "commAvgPct": 0.09,
+      "targetMonthlyOrders": 45,
+      "targetMonthlyCommSgd": 668
+    },
+    {
+      "id": "air",
+      "name": "PureAir SG",
+      "dir": "C:\\AI\\PureAir-SG",
+      "domain": "https://air.auraequip.com",
+      "avgTicketSgd": 240,
+      "commAvgPct": 0.10,
+      "targetMonthlyOrders": 32,
+      "targetMonthlyCommSgd": 768
+    },
+    {
+      "id": "brew",
+      "name": "BrewTech SG",
+      "dir": "C:\\AI\\BrewTech-SG",
+      "domain": "https://brew.auraequip.com",
+      "avgTicketSgd": 210,
+      "commAvgPct": 0.09,
+      "targetMonthlyOrders": 28,
+      "targetMonthlyCommSgd": 529
+    },
+    {
+      "id": "pet",
+      "name": "PetTech SG",
+      "dir": "C:\\AI\\Amazon",
+      "domain": "https://pet.auraequip.com",
+      "avgTicketSgd": 85,
+      "commAvgPct": 0.085,
+      "targetMonthlyOrders": 60,
+      "targetMonthlyCommSgd": 434
+    },
+    {
+      "id": "ergo",
+      "name": "ErgoDesk SG",
+      "dir": "C:\\AI\\ErgoDesk-SG",
+      "domain": "https://ergo.auraequip.com",
+      "avgTicketSgd": 340,
+      "commAvgPct": 0.09,
+      "targetMonthlyOrders": 20,
+      "targetMonthlyCommSgd": 612
+    },
+    {
+      "id": "glow",
+      "name": "GlowDevice SG",
+      "dir": "C:\\AI\\GlowDevice-SG",
+      "domain": "https://glow.auraequip.com",
+      "avgTicketSgd": 195,
+      "commAvgPct": 0.11,
+      "targetMonthlyOrders": 25,
+      "targetMonthlyCommSgd": 536
+    }
+  ]
+}
