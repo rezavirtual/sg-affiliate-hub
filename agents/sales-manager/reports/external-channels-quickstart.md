@@ -58,4 +58,6 @@ All posts are pre-written with non-spammy value, SGD prices, and Amazon.sg affil
   `C:\AI\SG-Affiliate-Hub\agents\sales-manager\reports\distribution-pack-week1.md`
 - **Week-2 December / 12.12 / Christmas Pack (HUANUO S$55.54 Spotlight, Lemon8 Carousel, Secret Santa Under S$60):**  
   `C:\AI\SG-Affiliate-Hub\agents\sales-manager\reports\distribution-pack-week2.md`
+- **Christmas & Year-End SG Pack (Dec 13–24, 100% Verified In-Stock Lineup — Telegram, HWZ, `r/askSingapore`, Lemon8, WhatsApp):**  
+  `C:\AI\SG-Affiliate-Hub\agents\sales-manager\reports\distribution-pack-xmas-sg.md`
 - **Master Link-in-Bio URL for TikTok / IG / Lemon8:** `https://auraequip.com/`

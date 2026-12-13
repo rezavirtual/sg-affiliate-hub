@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:56:39.050Z",
+  "generatedAt": "2026-12-13T09:43:14.280Z",
   "networkName": "AuraEquip Singapore Affiliate Network",
   "associateTag": "pettechsg-22",
   "revenueStatus": "CRITICAL_ZERO_REVENUE",
@@ -199,11 +199,11 @@
           "inStock": true
         },
         {
-          "asin": "B07TX8MT4F",
-          "title": "De'Longhi Nespresso Lattissima One – Capsule Coffee Maker with Automatic Milk System",
-          "priceSgd": 480,
-          "estCommSgd": 43.2,
-          "slug": "delonghi-nespresso-lattissima-one-capsule-machine",
+          "asin": "B0GY3712NS",
+          "title": "Kismile 20-Bar Stainless Espresso Machine with Integrated Conical Burr Grinder",
+          "priceSgd": 443.87,
+          "estCommSgd": 39.95,
+          "slug": "kismile-20-bar-espresso-machine-integrated-grinder",
           "inStock": true
         }
       ],
@@ -399,16 +399,16 @@
         {
           "asin": "B09WG9R7MY",
           "title": "Smart IPL Silk·Expert Pro 5 At-Home Laser Hair Removal System (IPL5157)",
-          "priceSgd": 581.37,
-          "estCommSgd": 63.95,
+          "priceSgd": 649.73,
+          "estCommSgd": 71.47,
           "slug": "braun-smart-ipl-silk-expert-pro-5-ipl5157",
           "inStock": true
         },
         {
           "asin": "B09QQ8MWGT",
           "title": "Photon 7-Color LED Light Therapy & Near-Infrared Facial Rejuvenation Mask",
-          "priceSgd": 386.89,
-          "estCommSgd": 42.56,
+          "priceSgd": 387.34,
+          "estCommSgd": 42.61,
           "slug": "bestqool-photon-7-color-led-light-therapy-mask",
           "inStock": true
         },
