@@ -1,28 +1,7 @@
 {
-  "generatedAt": "2026-11-29T02:05:12.827Z",
+  "generatedAt": "2026-12-14T10:33:00.902Z",
   "checkedCount": 10,
   "captchaEncountered": false,
-  "inStockCount": 2,
-  "candidates": [
-    {
-      "asin": "B07T3KCQ94",
-      "categorySlug": "monitor-arms",
-      "title": "HUANUO FlowLift™ Single Monitor Mount, 13 to 32 Inch Monitor Arm, Adjustable Monitor Stand, Vesa Mount with Clamp and Grommet Base - Fits 4.4 to 19.8lbs LCD Computer Monitors",
-      "priceSgd": 82.3,
-      "estCommSgd": 7.41,
-      "imageUrl": "https://m.media-amazon.com/images/I/61fxnkY3-5L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.sg/dp/B07T3KCQ94?tag=pettechsg-22",
-      "verifiedAt": "2026-11-29T02:05:04.488Z"
-    },
-    {
-      "asin": "B07DWM9WNM",
-      "categorySlug": "monitor-arms",
-      "title": "HUANUO Monitor and Laptop mount with Tray for 13-27 inch, Fully Adjustable Laptop Notebook Desk Mount up to 17 inch, Weight up to 22lbs, Extension with Clamp and Grommet Mounting Base",
-      "priceSgd": 55.54,
-      "estCommSgd": 5,
-      "imageUrl": "https://m.media-amazon.com/images/I/71rLXHbMciL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.sg/dp/B07DWM9WNM?tag=pettechsg-22",
-      "verifiedAt": "2026-11-29T02:05:06.240Z"
-    }
-  ]
+  "inStockCount": 0,
+  "candidates": []
 }
