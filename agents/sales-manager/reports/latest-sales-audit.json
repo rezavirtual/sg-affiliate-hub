@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T10:34:28.021Z",
+  "generatedAt": "2026-12-16T12:08:19.191Z",
   "networkName": "AuraEquip Singapore Affiliate Network",
   "associateTag": "pettechsg-22",
   "revenueStatus": "CRITICAL_ZERO_REVENUE",
   "summary": {
-    "totalSkus": 114,
+    "totalSkus": 89,
     "totalGuides": 42,
     "totalClicks": 0,
     "totalOrders": 0,
@@ -20,10 +20,10 @@
       "id": "camp",
       "name": "CampTech SG",
       "domain": "https://camp.auraequip.com",
-      "skuCount": 40,
-      "inStockCount": 33,
-      "inStockPct": 82.5,
-      "productPages": 40,
+      "skuCount": 32,
+      "inStockCount": 32,
+      "inStockPct": 100,
+      "productPages": 32,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -38,18 +38,10 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 48,
+        "taggedLinks": 40,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
-        {
-          "asin": "B0F4J9WFY8",
-          "title": "Renogy 200W Foldable Monocrystalline Solar Panel with Kickstand",
-          "priceSgd": 374.42,
-          "estCommSgd": 33.7,
-          "slug": "renogy-renogy-200w-foldable-monocrystalline-solar-b0f4j9wfy8",
-          "inStock": true
-        },
         {
           "asin": "B08G4R7SG5",
           "title": "CAMPROS 8-Person Family Camping Tent Waterproof Windproof",
@@ -64,6 +56,14 @@
           "priceSgd": 304.35,
           "estCommSgd": 27.39,
           "slug": "mhpowos-mhpowos-220w-weatherproof-ip67-foldable-so-b0d2lqv6qn",
+          "inStock": true
+        },
+        {
+          "asin": "B0DQ8VB8P1",
+          "title": "Ecosonique 200W Portable High-Efficiency Solar Panel Charger",
+          "priceSgd": 296.19,
+          "estCommSgd": 26.66,
+          "slug": "ecosonique-ecosonique-200w-portable-high-efficiency-s-b0dq8vb8p1",
           "inStock": true
         }
       ],
@@ -94,10 +94,10 @@
       "id": "air",
       "name": "PureAir SG",
       "domain": "https://air.auraequip.com",
-      "skuCount": 14,
-      "inStockCount": 8,
-      "inStockPct": 57.1,
-      "productPages": 14,
+      "skuCount": 9,
+      "inStockCount": 9,
+      "inStockPct": 100,
+      "productPages": 9,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -112,7 +112,7 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 20,
+        "taggedLinks": 15,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
@@ -160,10 +160,10 @@
       "id": "brew",
       "name": "BrewTech SG",
       "domain": "https://brew.auraequip.com",
-      "skuCount": 17,
-      "inStockCount": 14,
-      "inStockPct": 82.4,
-      "productPages": 17,
+      "skuCount": 15,
+      "inStockCount": 15,
+      "inStockPct": 100,
+      "productPages": 15,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -178,7 +178,7 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 21,
+        "taggedLinks": 19,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
@@ -234,10 +234,10 @@
       "id": "pet",
       "name": "PetTech SG",
       "domain": "https://pet.auraequip.com",
-      "skuCount": 13,
+      "skuCount": 8,
       "inStockCount": 8,
-      "inStockPct": 61.5,
-      "productPages": 13,
+      "inStockPct": 100,
+      "productPages": 8,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -252,7 +252,7 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 31,
+        "taggedLinks": 21,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
@@ -308,10 +308,10 @@
       "id": "ergo",
       "name": "ErgoDesk SG",
       "domain": "https://ergo.auraequip.com",
-      "skuCount": 16,
+      "skuCount": 13,
       "inStockCount": 13,
-      "inStockPct": 81.3,
-      "productPages": 16,
+      "inStockPct": 100,
+      "productPages": 13,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -326,7 +326,7 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 23,
+        "taggedLinks": 20,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
@@ -374,10 +374,10 @@
       "id": "glow",
       "name": "GlowDevice SG",
       "domain": "https://glow.auraequip.com",
-      "skuCount": 14,
-      "inStockCount": 13,
-      "inStockPct": 92.9,
-      "productPages": 14,
+      "skuCount": 12,
+      "inStockCount": 12,
+      "inStockPct": 100,
+      "productPages": 12,
       "guidePages": 7,
       "trackedClicks": 0,
       "trackedOrders": 0,
@@ -392,7 +392,7 @@
         "hasRobots": true,
         "hasJsonLd": true,
         "hasOpenGraph": true,
-        "taggedLinks": 18,
+        "taggedLinks": 16,
         "untaggedAmazonLinks": 0
       },
       "topAnchors": [
@@ -431,11 +431,11 @@
           "inStock": true
         },
         {
-          "asin": "B07FSBH6XY",
-          "title": "Heated Anti-Frizz Ceramic Hair Straightening Brush (BHH880)",
-          "priceSgd": 54,
-          "estCommSgd": 5.94,
-          "slug": "philips-beauty-heated-anti-frizz-ceramic-hair-stra",
+          "asin": "B08JSMR854",
+          "title": "3-in-1 Waterproof Sonic Facial Cleansing & Exfoliating Brush System",
+          "priceSgd": 37.37,
+          "estCommSgd": 4.11,
+          "slug": "touchbeauty-3-in-1-waterproof-sonic-facial-cleansi",
           "inStock": true
         }
       ],

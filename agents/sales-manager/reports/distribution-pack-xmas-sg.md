@@ -18,7 +18,7 @@
 | **BrewTech SG** | HARIO VKF-120-MB Fit V60 Precision Flow Drip Kettle 800ml (`B07C9GG9XH`) | **S$44.13** | S$3.97 | `https://brew.auraequip.com/products/hario-vkf-120-mb-fit-v60-precision-kettle-matte-black.html` |
 | **BrewTech SG** | 4-in-1 Electric Automatic Milk Frother & Cold Foam Steamer (`B0G5PL51K7`) | **S$50.41** | S$4.54 | `https://brew.auraequip.com/products/electric-automatic-milk-frother-steamer-4in1.html` |
 | **PetTech SG** | Tomxcute Stainless Steel Smart Pet Water Fountain 3.2L (`B09DSVFNRW`) | **S$51.52** | S$4.38 | `https://pet.auraequip.com/products/tomxcute-stainless-steel-pet-fountain.html` |
-| **GlowDevice SG** | Heated Anti-Frizz Ceramic Hair Straightening Brush BHH880 (`B07FSBH6XY`) | **S$54.00** | S$5.94 | `https://glow.auraequip.com/products/philips-beauty-heated-anti-frizz-ceramic-hair-stra.html` |
+| **GlowDevice SG** | 3-in-1 Waterproof Sonic Facial Cleansing & Exfoliating Brush (`B08JSMR854`) | **S$37.37** | S$4.11 | `https://glow.auraequip.com/products/touchbeauty-3-in-1-waterproof-sonic-facial-cleansi.html` |
 | **GlowDevice SG** | 288-LED Silicone Red, Blue & Near-Infrared Light Therapy Mask (`B0HGY31CNT`) | **S$57.63** | S$6.34 | `https://glow.auraequip.com/products/copyjoy-288-led-silicone-red-blue-nir-mask.html` |
 | **CampTech SG** | Camping Moon 1.5L Stainless Steel Campfire Pouring Kettle (`B0CZRD7M5P`) | **S$64.81** | S$5.83 | `https://camp.auraequip.com/products/camping-moon-camping-moon-15l-stainless-steel-campfire--b0czrd7m5p.html` |
 
@@ -28,7 +28,7 @@
 | **GlowDevice SG** | Smart IPL Silk·Expert Pro 5 Laser Hair Removal System (`B09WG9R7MY`) | **S$649.73** | **S$71.47** | `https://glow.auraequip.com/products/braun-smart-ipl-silk-expert-pro-5-ipl5157.html` |
 | **BrewTech SG** | Fully Automatic 20-Bar Espresso Machine w/ Microfoam Wand (`B0DSVVTN8T`) | **S$583.46** | **S$52.51** | `https://brew.auraequip.com/products/fully-automatic-20-bar-professional-espresso-machine.html` |
 | **BrewTech SG** | De'Longhi Nespresso Lattissima One Automatic Milk System (`B07TX8MT4F`) | **S$360.14** | **S$32.41** | `https://brew.auraequip.com/products/delonghi-nespresso-lattissima-one-capsule-machine.html` |
-| **CampTech SG** | Renogy 200W Foldable Monocrystalline Solar Panel (`B0F4J9WFY8`) | **S$374.42** | **S$33.70** | `https://camp.auraequip.com/products/renogy-renogy-200w-foldable-monocrystalline-solar-b0f4j9wfy8.html` |
+| **CampTech SG** | MHPOWOS 220W Weatherproof IP67 Foldable Solar Panel (`B0D2LQV6QN`) | **S$304.35** | **S$27.39** | `https://camp.auraequip.com/products/mhpowos-mhpowos-220w-weatherproof-ip67-foldable-so-b0d2lqv6qn.html` |
 | **GlowDevice SG** | Pro 25J Triple-Pulse Sapphire Ice-Cooling IPL Handset (`B0GVSBV7V9`) | **S$283.86** | **S$31.22** | `https://glow.auraequip.com/products/glowpro-sapphire-pro-25j-triple-pulse-sapphire-ice.html` |
 | **ErgoDesk SG** | Executive High-Back Ergonomic Mesh Chair (`B08XXG34F3`) | **S$278.02** | **S$25.02** | `https://ergo.auraequip.com/products/executive-high-back-ergonomic-mesh-chair.html` |
 | **PureAir SG** | Temtop LKC-1000S+ 2nd Gen Formaldehyde & PM2.5 Monitor (`B08DNJ8L55`) | **S$225.08** | **S$22.51** | `https://air.auraequip.com/products/temtop-lkc-1000s-plus-professional-air-quality-detector.html` |
@@ -87,7 +87,7 @@ node C:\AI\SG-Affiliate-Hub\agents\sales-manager\telegram-deal-broadcaster.js --
 > 3. **WFH Friends (S$40.37):** Suptek 13"–32" Monitor Arm Mount — https://ergo.auraequip.com/products/suptek-monitor-stand-arm-13-to-32-inches.html
 > 4. **Home Coffee Lovers (S$50.41):** 4-in-1 Warm/Cold Automatic Milk Frother — https://brew.auraequip.com/products/electric-automatic-milk-frother-steamer-4in1.html
 > 5. **Cat/Dog Parents (S$51.52):** Tomxcute 3.2L SUS304 Stainless Steel Pet Water Fountain — https://pet.auraequip.com/products/tomxcute-stainless-steel-pet-fountain.html
-> 6. **Humid SG Hair Fix (S$54.00):** Heated Anti-Frizz Ceramic Hair Straightening Brush — https://glow.auraequip.com/products/philips-beauty-heated-anti-frizz-ceramic-hair-stra.html
+> 6. **Self-Care Gift (S$37.37):** 3-in-1 Waterproof Sonic Facial Cleansing Brush — https://glow.auraequip.com/products/touchbeauty-3-in-1-waterproof-sonic-facial-cleansi.html
 >
 > Full 6-niche SG guides + free calculators (HDB dehumidifier sizer, iced latte payback, pet hydration): https://auraequip.com/
 > *(Disclosure: Amazon.sg affiliate links via tag pettechsg-22.)*
