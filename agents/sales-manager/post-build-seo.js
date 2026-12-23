@@ -1382,6 +1382,103 @@ ${allItems.join('\n')}
   console.log(` ✔ [Master RSS] Generated https://auraequip.com/feed.xml with ${allItems.length} items across 6 stores.`);
 }
 
+function enhanceGuidePagesCro(store, products) {
+  const guidesDir = path.join(store.dir, 'dist', 'guides');
+  if (!fs.existsSync(guidesDir) || !Array.isArray(products) || products.length === 0) return 0;
+
+  const valid = products.filter(p => p && Number(p.priceSgd || p.price || 0) > 0);
+  const inStock = valid.filter(p => p.inStock !== false);
+  const pool = inStock.length > 0 ? inStock : valid;
+  if (pool.length === 0) return 0;
+
+  // Pick best Under-S$65 Cookie-Trigger SKU (fallback to lowest-priced in-stock SKU)
+  const under65 = [...pool]
+    .filter(p => Number(p.priceSgd || p.price) <= 65)
+    .sort((a, b) => Number(a.priceSgd || a.price) - Number(b.priceSgd || b.price));
+  const pick = under65[0] || [...pool].sort((a, b) => Number(a.priceSgd || a.price) - Number(b.priceSgd || b.price))[0];
+  if (!pick) return 0;
+
+  const price = Number(pick.priceSgd || pick.price);
+  const priceLabel = `S$${price.toFixed(2)}`;
+  const rawTitle = String(pick.title || pick.name || `${store.name} Quick Deal`).trim();
+  const shortTitle = rawTitle.length > 62 ? `${rawTitle.slice(0, 59)}...` : rawTitle;
+  const dealUrl = (pick.affiliateUrl && pick.affiliateUrl.includes('tag=pettechsg-22'))
+    ? pick.affiliateUrl
+    : `https://www.amazon.sg/dp/${pick.asin}/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1`;
+  const primeTrialUrl = 'https://www.amazon.sg/tryprimefree?tag=pettechsg-22';
+  const accent = (SEASONAL_CONFIG[store.id] && SEASONAL_CONFIG[store.id].accent) || '#0f766e';
+  const badgeText = price <= 65 ? '⚡ UNDER-S$65 PRIME QUICK DEAL' : '⚡ TOP BUDGET PRIME DEAL';
+
+  const croBlock = `<!-- AURA_GUIDE_CRO_START -->
+  <style>
+    #aura-guide-cro-card {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 296px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid ${accent};
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+      padding: 13px 14px 12px;
+      z-index: 60;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    #aura-guide-cro-card .aura-cro-close {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      background: transparent;
+      border: none;
+      color: #64748b;
+      font-size: 1rem;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 5px;
+    }
+    @media (max-width: 768px) {
+      #aura-guide-cro-card {
+        left: 12px;
+        right: 12px;
+        bottom: 66px;
+        width: auto;
+        padding: 11px 12px;
+      }
+    }
+  </style>
+  <aside id="aura-guide-cro-card" aria-label="Amazon.sg Prime Quick Deal">
+    <button type="button" class="aura-cro-close" aria-label="Dismiss quick deal" onclick="document.getElementById('aura-guide-cro-card').style.display='none';">&times;</button>
+    <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.04em;color:${accent};margin-bottom:5px;padding-right:18px;">${badgeText}</div>
+    <div style="font-size:0.84rem;font-weight:700;color:#0f172a;line-height:1.35;margin-bottom:8px;">${escapeHtmlAttr(shortTitle)}</div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;">
+      <div>
+        <span style="font-size:1.05rem;font-weight:800;color:#059669;">${priceLabel}</span>
+        <span style="font-size:0.7rem;font-weight:700;color:#475569;margin-left:4px;">SGD &bull; Prime</span>
+      </div>
+      <a href="${escapeHtmlAttr(dealUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="background:${accent};color:#ffffff;font-size:0.78rem;font-weight:800;padding:8px 12px;border-radius:8px;text-decoration:none;white-space:nowrap;">Check Amazon.sg &rarr;</a>
+    </div>
+    <div style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:7px 9px;text-align:center;">
+      <a href="${primeTrialUrl}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="font-size:0.74rem;font-weight:700;color:#0f766e;text-decoration:none;">🎁 Free 1-Day SG Delivery: Try Amazon Prime 30 Days Free &rarr;</a>
+    </div>
+  </aside>
+  <!-- AURA_GUIDE_CRO_END -->`;
+
+  let updated = 0;
+  const files = fs.readdirSync(guidesDir).filter(f => f.endsWith('.html'));
+  for (const file of files) {
+    const fullPath = path.join(guidesDir, file);
+    let html = fs.readFileSync(fullPath, 'utf8');
+    if (html.includes('<!-- AURA_GUIDE_CRO_START -->')) continue;
+    if (html.includes('</body>')) {
+      html = html.replace('</body>', () => `${croBlock}\n</body>`);
+      fs.writeFileSync(fullPath, html, 'utf8');
+      updated++;
+    }
+  }
+  return updated;
+}
+
 function generateSitemap(store) {
   const distDir = path.join(store.dir, 'dist');
   if (!fs.existsSync(distDir)) return 0;
@@ -1446,9 +1543,21 @@ function main() {
   } catch (err) {
     console.warn(`[Post-Build SEO] Long-tail guide hook warning: ${err.message}`);
   }
+  try {
+    const mod2027 = require('./generate-2027-guides.js');
+    const resolvedRoot = (filterId && targets[0]) ? targets[0].dir : storeRootOverride;
+    if (typeof mod2027.run2027Guides === 'function') {
+      mod2027.run2027Guides(filterId, resolvedRoot);
+    }
+  } catch (err) {
+    console.warn(`[Post-Build SEO] 2027 guide hook warning: ${err.message}`);
+  }
   for (const s of targets) {
+    const seedPath = path.join(s.dir, 'data', 'products-seed.json');
+    const products = fs.existsSync(seedPath) ? JSON.parse(fs.readFileSync(seedPath, 'utf8')) : [];
+    const guideCroCount = enhanceGuidePagesCro(s, products);
     const smCount = generateSitemap(s);
-    console.log(` ✔ [Sitemap Sync] ${s.name}: ${smCount} live URLs written to dist/sitemap.xml`);
+    console.log(` ✔ [Guide CRO + Sitemap] ${s.name}: GuideCRO(+${guideCroCount}), ${smCount} live URLs written to dist/sitemap.xml`);
   }
 }
 
