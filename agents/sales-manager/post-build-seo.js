@@ -674,6 +674,46 @@ function enhanceProductPagesOg(store, products) {
       updated++;
     }
 
+    // Cookie-Trigger Cross-Sell + Prime Trial Box on every product page (idempotent)
+    const otherInStock = products.filter(x => x && x.inStock !== false && (!p || x.asin !== p.asin) && Number(x.priceSgd || x.price || 0) > 0);
+    const crossSellPick = [...otherInStock]
+      .filter(x => Number(x.priceSgd || x.price) >= 18 && Number(x.priceSgd || x.price) <= 65)
+      .sort((a, b) => Number(a.priceSgd || a.price) - Number(b.priceSgd || b.price))[0]
+      || [...otherInStock].sort((a, b) => Number(a.priceSgd || a.price) - Number(b.priceSgd || b.price))[0];
+
+    if (crossSellPick) {
+      const csPrice = Number(crossSellPick.priceSgd || crossSellPick.price).toFixed(2);
+      const csTitle = escapeHtmlAttr((crossSellPick.title || crossSellPick.name || '').slice(0, 82));
+      const csAmzUrl = (crossSellPick.affiliateUrl && crossSellPick.affiliateUrl.includes('tag=pettechsg-22'))
+        ? crossSellPick.affiliateUrl
+        : `https://www.amazon.sg/dp/${crossSellPick.asin}/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1`;
+      const csReviewUrl = crossSellPick.slug ? `./${crossSellPick.slug}.html` : '../index.html';
+      const csBlock = `    <!-- AURA_CROSSSELL_START -->
+    <div id="aura-cookie-crosssell" style="max-width:1080px;margin:20px auto 16px;padding:18px 20px;border-radius:14px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);border:1px solid #fcd34d;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 4px 14px rgba(180,83,9,0.08);">
+      <div style="flex:1;min-width:240px;">
+        <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#b45309;margin-bottom:4px;">⚡ Popular Amazon.sg Prime Add-On (${Number(csPrice) <= 65 ? 'Under S$65' : 'Fast-Ship SG Pick'})</div>
+        <div style="font-size:0.96rem;font-weight:800;color:#0f172a;line-height:1.35;">${csTitle} <span style="color:#0f766e;margin-left:6px;">S$${csPrice}</span></div>
+        <div style="font-size:0.78rem;color:#78350f;margin-top:4px;">Verified in-stock on Amazon.sg &bull; <a href="https://www.amazon.sg/tryprimefree?tag=pettechsg-22" target="_blank" rel="nofollow sponsored noopener noreferrer" style="color:#0369a1;font-weight:700;text-decoration:underline;">Try Amazon Prime SG Free 30 Days &rarr;</a></div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a href="${escapeHtmlAttr(csAmzUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="background:#b45309;color:#ffffff;font-weight:800;font-size:0.84rem;padding:10px 16px;border-radius:10px;text-decoration:none;white-space:nowrap;">Check S$${csPrice} Deal on Amazon.sg &rarr;</a>
+        <a href="${escapeHtmlAttr(csReviewUrl)}" style="background:#ffffff;color:#0f172a;border:1px solid #cbd5e1;font-weight:700;font-size:0.8rem;padding:9px 12px;border-radius:10px;text-decoration:none;white-space:nowrap;">Details</a>
+      </div>
+    </div>
+    <!-- AURA_CROSSSELL_END -->`;
+      html = html.replace(/\s*<!-- AURA_CROSSSELL_START -->[\s\S]*?<!-- AURA_CROSSSELL_END -->/g, '');
+      if (html.includes('<div id="aura-wa-share"')) {
+        html = html.replace('<div id="aura-wa-share"', () => `${csBlock}\n    <div id="aura-wa-share"`);
+      } else if (html.includes('<div class="mobile-sticky-cta">')) {
+        html = html.replace('<div class="mobile-sticky-cta">', () => `${csBlock}\n    <div class="mobile-sticky-cta">`);
+      } else if (html.includes('</main>')) {
+        html = html.replace('</main>', () => `${csBlock}\n  </main>`);
+      } else {
+        html = html.replace('</body>', () => `${csBlock}\n</body>`);
+      }
+      modified = true;
+    }
+
     // One-Click WhatsApp Share bar on product pages
     if (!html.includes('aura-wa-share')) {
       const waMsg = encodeURIComponent(`Check out this Singapore Amazon.sg pick (${priceLabel}): ${titleBase} — ${pageUrl}`);
@@ -841,7 +881,7 @@ function buildSeasonalBanner(seasonal) {
   <div id="aura-1212-banner" style="background:linear-gradient(90deg,#0f172a 0%,#134e4a 100%);color:#f8fafc;padding:10px 16px;border-bottom:1px solid rgba(45,212,191,0.35);">
     <div style="max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:0.86rem;">
       <div><span style="background:#14b8a6;color:#042f2e;font-weight:800;padding:2px 8px;border-radius:999px;font-size:0.74rem;margin-right:8px;">${seasonal.bannerBadge}</span><span>${escapeHtmlAttr(seasonal.bannerText)}</span></div>
-      <a href="./guides/${seasonal.guide.slug}" style="color:#5eead4;font-weight:800;text-decoration:none;white-space:nowrap;">Read Dec 2026 Buying Guide &rarr;</a>
+      <a href="./guides/${seasonal.guide.slug}" style="color:#5eead4;font-weight:800;text-decoration:none;white-space:nowrap;">Read 2026/27 SG Buying Guide &rarr;</a>
     </div>
   </div>
   <!-- AURA_SEASONAL_BANNER_END -->`;
@@ -860,11 +900,11 @@ function buildAutoPromoScript(seasonal) {
       badge = '🔥 12.12 MEGA SALE LIVE';
       text = 'Check live 12.12 Amazon.sg Prime deals on ' + niche + ' with fast local SG delivery.';
     } else if (md >= 1214 && md <= 1225) {
-      badge = '🎄 CHRISTMAS GIFT DEALS';
-      text = 'Last-minute Christmas Prime deals on ' + niche + ' — fast 1–3 day delivery across Singapore.';
+      badge = '🎄 LAST-MINUTE CHRISTMAS & BOXING DAY';
+      text = 'Verified in-stock Amazon.sg Prime deals on ' + niche + ' — fast 1–2 day Singapore delivery.';
     } else if (md >= 1226 || md <= 105) {
-      badge = '🎆 NEW YEAR ' + (m === 12 ? y + 1 : y) + ' DEALS';
-      text = 'Start the new year upgraded — check live Amazon.sg Prime prices on ' + niche + '.';
+      badge = '🎆 BOXING DAY & NEW YEAR ' + (m === 12 ? y + 1 : y) + ' DEALS';
+      text = 'Year-end clearance & New Year upgrades — live Amazon.sg Prime prices on ' + niche + '.';
     } else if (md >= 106 && md <= 215) {
       badge = '🧧 CNY HOME PREP DEALS';
       text = 'Get your HDB/BTO ready for Chinese New Year — live Amazon.sg Prime offers on ' + niche + '.';
